@@ -1,26 +1,26 @@
 # Welcome to the bears wiki!
 ---
 
-This is our TODO list:
+## This is our TODO list:
 
-Fix Favicon
+1. Fix Favicon
 
-Make images load faster (compress/resize)
+1. Make images load faster (compress/resize)
 
-Fix Events
+1. Fix Events
 
-Process above PHP form with Gale Shapelly
+1. Process above PHP form with Gale Shapelly
 
-Map is not necessary
+1. Map is not necessary
 
-Work on footer aestheics
+1. Work on footer aestheics
 
-BEARS responsive
+1. BEARS responsive
 
-Upload feedback form
+1. Upload feedback form
 
-Upload Mentor/Mentee handbook
+1. Upload Mentor/Mentee handbook
 
-get cornellbears.com to redirect to cornellbears.org
+1. get cornellbears.com to redirect to cornellbears.org
 
-validate form
+1. validate form
