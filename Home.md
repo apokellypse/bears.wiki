@@ -1,5 +1,3 @@
-Welcome to the bears wiki!
-
 # Welcome to the bears wiki!
 ---
 
