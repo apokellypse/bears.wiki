@@ -1,4 +1,5 @@
-Welcome to the bears wiki!
+# Welcome to the bears wiki!
+---
 
 This is our TODO list:
 
